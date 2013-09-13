@@ -12,8 +12,7 @@ exemple:
 
 la page index de document/documents est appelée:
 le fichier yml est comme suit:
-`
-document:
+`document:
 
   documents:
 
@@ -21,8 +20,7 @@ document:
 
   index:
 
-     title_page: Tous
-` 
+     title_page: Tous` 
 
 dans Document::DocumentsController#index:
 
