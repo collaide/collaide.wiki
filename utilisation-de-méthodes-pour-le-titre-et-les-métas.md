@@ -11,18 +11,22 @@ Pour encore ajouter des valeurs, on peut utiliser content_for (dans la vue ou le
 exemple:
 
 la page index de document/documents est appelée:
-le fichier yml est comme suit: 
-document:
+le fichier yml est comme suit:
+`document:
   documents:
   title_page: Documents scolaires
   index:
-     title_page: Tous
+     title_page: Tous` 
+
 dans Document::DocumentsController#index:
-... 
+
+...
+ 
 content_for(:title, "page #{params[page]}") unless params...
+
 ...
 
-Au final,, le titre sera: collaide - Documents scolaires - Tous et si la page 2 ou plus est séléctionnée :
+Au final, le titre sera: collaide - Documents scolaires - Tous et si la page 2 ou plus est séléctionnée :
 collaide - Document scolaires - Tous - page 2
 
 # Pigé ?
