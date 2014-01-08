@@ -14,7 +14,11 @@ Ces classes ont deux buts:
 
 ## Un observer permet d'enregistrer les notifications d'un modèle particulier
 
-Pour enregistrer une nouvelle notification voici le code: `MaClasseDeNotification#perform_later(:la_méthode_contenant_le_texte_de_la_notification, [les_paramètres_de_la_méthode], <pour qui elle doit être créée>)` le dernier paramètres peut être données de ces manières:
+Pour enregistrer une nouvelle notification voici le code: 
+
+`MaClasseDeNotification#perform_later(:la_méthode_contenant_le_texte_de_la_notification, [les_paramètres_de_la_méthode], <pour qui elle doit être créée>)` 
+
+le dernier paramètres peut être données de ces manières:
 
     user: id_d_utilisateur
     users: <tableau d'id de plusieurs utilisateurs>
