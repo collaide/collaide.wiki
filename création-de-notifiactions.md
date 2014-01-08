@@ -16,7 +16,11 @@ Ces classes ont deux buts:
 
 Pour enregistrer une nouvelle notification voici le code: 
 
-`MaClasseDeNotification#perform_later(:la_méthode_contenant_le_texte_de_la_notification, [les_paramètres_de_la_méthode], <pour qui elle doit être créée>)` 
+`MaClasseDeNotification#perform_later(
+    :la_méthode_contenant_le_texte_de_la_notification, 
+    [les_paramètres_de_la_méthode], 
+    <pour qui elle doit être créée>
+)` 
 
 le dernier paramètres peut être données de ces manières:
 
