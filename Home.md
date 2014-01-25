@@ -5,3 +5,6 @@
 
 ## outils développés pour collaide
 * [gestion des notifiactions](https://github.com/facenord-sud/collaide/wiki/création-de-notifiactions)
+
+## Mises à jour
+[Rails 4](https://github.com/facenord-sud/collaide/wiki/Mise-à-jour-de-rails-4)
