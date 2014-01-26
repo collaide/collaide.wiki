@@ -32,3 +32,15 @@ Avec l'utilisateur admin:
 Remplacer à la ligne 90 ` PEER ` par ` md5 ` et relancer postgres:
 
     sudo /etc/init.d/postgresql restart
+
+Se connecter avec postgres et créer un nouveau rôle:
+    
+    sudo -i -u postgres
+    postgres@vps45540:~$ createuser -P <rôle>
+    Shall the new role be a superuser? (y/n) n
+    Shall the new role be allowed to create databases? (y/n) n
+    Shall the new role be allowed to create more new roles? (y/n) n
+
+créer une nouvelle base de donnée: 
+
+    createdb -O <rôle> -E UTF8 <base>
