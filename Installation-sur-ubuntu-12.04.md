@@ -20,3 +20,15 @@ Mettre à jour les paquets et leur liste et installer qqe paquets de base:
 
     sudo apt-get install postgresql
     sudo -i -u postgres
+
+Vérifier l'encodage qui doit être en UTF-8 (nécessite d'être connecté avec l'utilisateur postgres)
+
+    psql -l
+
+Avec l'utilisateur admin:
+
+    sudo vi /etc/postgresql/9.1/main/pg_hba.conf
+
+Remplacer à la ligne 90 ` PEER ` par ` md5 ` et relancer postgres:
+
+    sudo /etc/init.d/postgresql restart
