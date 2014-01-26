@@ -72,3 +72,29 @@ Avec admin pour enlever prod des sudoers:
 
 ### Installation de passenger
 
+    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
+    sudo apt-get install apt-transport-https ca-certificates
+    sudo vi /etc/apt/sources.list.d/passenger.list
+    sudo chown root: /etc/apt/sources.list.d/passenger.list
+    sudo chmod 600 /etc/apt/sources.list.d/passenger.list
+    sudo apt-get update
+    sudo apt-get install libapache2-mod-passenger
+
+### Déploiment de rails
+
+Avec admin:
+
+    sudo mkdir /www
+    sudo chmod 755 /www
+    sudo chown prod:prod /www
+
+Configurer 
+    
+    sudo cp default default.bak
+    sudo echo
+    sudo vi /etc/apache2/sites-available/default
+
+Avec prod:
+
+    cd /www
+    
