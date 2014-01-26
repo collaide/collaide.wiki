@@ -38,9 +38,37 @@ Se connecter avec postgres et créer un nouveau rôle:
     sudo -i -u postgres
     postgres@vps45540:~$ createuser -P <rôle>
     Shall the new role be a superuser? (y/n) n
-    Shall the new role be allowed to create databases? (y/n) n
-    Shall the new role be allowed to create more new roles? (y/n) n
+    Shall the new role be allowed to create databases? (y/n) y
+    Shall the new role be allowed to create more new roles? (y/n) y
 
 créer une nouvelle base de donnée: 
 
-    createdb -O <rôle> -E UTF8 <base>
+    createdb -O <rôle> -E UTF8 <base = rôle>
+
+Tester:
+    psql -U <rôle>
+
+### Installer rvm
+
+Tout ce passe avec l'utilisateur prod
+
+    \curl -sSL https://get.rvm.io | bash
+    source /home/prod/.rvm/scripts/rvm
+
+Avec admin: 
+
+    sudo ln -sf /proc/self/fd /dev/fd
+    sudo adduser prod sudo
+L'ajout de prod aux sudoers et momentané. Il permet à RVM de faire un `apt-get update`
+
+Avec prod:
+
+    rvm install 2.1.0
+    rvm user --default ruby
+
+Avec admin pour enlever prod des sudoers:
+
+    sudo deluser prod sudo
+
+### Installation de passenger
+
