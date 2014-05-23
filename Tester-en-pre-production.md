@@ -2,7 +2,7 @@ On peut tester en local avec la même configuration que le serveur de production
 
 1. installer [vagrant](http://docs.vagrantup.com/v2/getting-started/index.html)
 2. être dans le répertoire de base de collaide
-2. télécharger la bonne box ` vagrant add precise_server https://dl.dropboxusercontent.com/u/65867831/package.box`
+2. télécharger la bonne box ` vagrant box add precise_server https://dl.dropboxusercontent.com/u/65867831/package.box`
 4. lancer la commande ` vagrant up `
 5. une fois le système lancé, visiter la page localhost:3333
 6. une fois fini ` vagrant halt `
