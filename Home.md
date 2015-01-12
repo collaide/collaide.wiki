@@ -1,5 +1,8 @@
 # Liste des ressources:
 
+## Développement:
+* [todo](https://github.com/collaide/collaide/wiki/Todos)
+
 ## helpers methods:
 * [full_title, key_words et description](https://github.com/facenord-sud/collaide/wiki/utilisation-de-méthodes-pour-le-titre-et-les-métas)
 
