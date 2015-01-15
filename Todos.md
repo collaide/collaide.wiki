@@ -3,7 +3,8 @@
   * Design d'e-mails
   * Responsive
 * Programmation
-  * Footer§
+  * Vouvoiement (prof + élèves + n'import qui)
+  * Footer
   * Accueil
     * Texte accueil meilleur
     * Uniquement création de groupe avec nom du group
@@ -26,7 +27,8 @@
       * Moyen de numéroter les étapes
       * Redirection vers groupe
     * Invitations
-      * Mettre en gros Invite des amis dans le groupe ! avec un smiley triste???
+      * Mettre en gros Invitez des amis dans le groupe ! avec un smiley triste???
+      * 
     * Droits
     * Paramètres
     * Discussions
@@ -40,6 +42,8 @@
     * Inscription / Connexion
       * Réseaux sociaux
       * Menu de droite
+        * fermer le menu
+        * connexion / inscription par réseaux sociaux
     * Notifications
       * Simplification
     * Activités
