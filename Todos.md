@@ -3,10 +3,30 @@
   * Design d'e-mails
   * Responsive
 * Programmation
+  * Footer§
+  * Accueil
+    * Texte accueil meilleur
+    * Uniquement création de groupe avec nom du group
+    * Plus d'explication en bleu clair
+    * Fonctionnalité du groupe (fil d'actualité, document groupés, discussions)
+    * étapes de création d'un groupe
+    * Conseils / idées
   * Documents
     * Guider utilisateur après téléchargement
   * Groupes
+    * Création
+      * gérer les deux cas (connecté ou non)
+      * non connecté
+        * page pour connexion par réseaux sociaux ou entrer e-mail
+        * page pour nom d'utilisateur et mot de passe (si e-mail)
+        * créer le groupe
+      * Connecté
+        * créer le groupe
+        * rediriger vers page d'accueil du groupe
+      * Moyen de numéroter les étapes
+      * Redirection vers groupe
     * Invitations
+      * Mettre en gros Invite des amis dans le groupe ! avec un smiley triste???
     * Droits
     * Paramètres
     * Discussions
@@ -16,6 +36,10 @@
   * Enlever turbo-links
   * Upgrade à la dernière version
   * Utilisateur
+    * E-mails devise
+    * Inscription / Connexion
+      * Réseaux sociaux
+      * Menu de droite
     * Notifications
       * Simplification
     * Activités
