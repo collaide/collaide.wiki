@@ -15,6 +15,7 @@
   * Documents
     * Guider utilisateur après téléchargement
   * Groupes
+    * Menu vertical à gauche avec onglet (tabs)
     * Création
       * gérer les deux cas (connecté ou non)
       * non connecté
